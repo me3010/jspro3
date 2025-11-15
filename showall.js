@@ -65,7 +65,7 @@ function darwfav(products) {
         return `
         <div class="col">
             <div class="card ff fg text-center">
-                <img src="${item.img}" alt="..." style="height:200px" class="mnn">
+                <img src="${item.img}" alt="..." style="height:200px"">
                 <div class="card-body text-center m-auto text-capitalize" ">
                     <h5 class="card-title">${item.title}</h5>
                     <p class="card-text">Category: ${item.catg}</p>

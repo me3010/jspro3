@@ -35,7 +35,7 @@ function createprodcts(items) {
     return `
       <div class="col">
         <div class="card ff ">
-          <img src="${item.img}" alt="..." style="height:300px">
+          <img src="${item.img}" alt="..." style="height:280px">
           <div class="card-body text-start m-auto text-capitalize" style="width: 200px;">
             <h5 class="card-title ">${item.title}</h5>
             <p class="card-text">Price: ${item.price}$</p>
