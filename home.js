@@ -197,7 +197,7 @@ function loadCart() {
   });
 }
 
-//
+// 
 
 document.querySelectorAll(".her").forEach(her => {
     her.addEventListener("click", e => {

@@ -35,7 +35,7 @@ function darwpro(products) {
    <div class="card ff  mb-3" style="max-width: 540px;">
      <div class="row g-0"> 
       <div class="col-md-4"> 
-        <img src="${item.img}" alt="..." style="height:100% ; width:150px">
+        <img src="${item.img}" alt="..."  style="height:180px ; width:150px">
        </div> <div class="col-md-8">
          <div class="card-body"> 
           <h5 class="card-title">${item.title}</h5>
@@ -65,12 +65,12 @@ function darwfav(products) {
         return `
         <div class="col">
             <div class="card ff fg text-center">
-                <img src="${item.img}" alt="..." style="height:200px">
+                <img src="${item.img}" alt="..." style="height:200px" class="mnn">
                 <div class="card-body text-center m-auto text-capitalize" ">
                     <h5 class="card-title">${item.title}</h5>
                     <p class="card-text">Category: ${item.catg}</p>
                     <a href="#" class="her text-decoration-none">
-                        <i class="fas fa-heart fog" data-id="${item.id}" style="color: red;"></i>
+                        <i class="fas fa-heart fog" data-id="${item.id}" style="color: red ;"></i>
                     </a>
                 </div>
             </div>
