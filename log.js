@@ -31,7 +31,7 @@ if( password.value.trim() === getpass.trim() && email.value.trim()===getemail.tr
     
 
 setTimeout(()=>{
-    window.location="home.html"
+    window.location="index.html"
 },1000)
         
 }
